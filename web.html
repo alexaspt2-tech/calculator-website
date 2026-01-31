@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+
+<body>
+
+<h2>Simple Calculator</h2>
+
+<!-- USER INPUT (replaces input() in Python) -->
+<input type="number" id="a" placeholder="Enter first number">
+<input type="number" id="b" placeholder="Enter second number">
+<br><br>
+
+<!-- BUTTONS (replaces menu option) -->
+<button onclick="add()">Add</button>
+<button onclick="sub()">Subtract</button>
+<button onclick="divi()">Divide</button>
+<button onclick="mul()">Multiply</button>
+<button onclick="power()">Power</button>
+<button onclick="floor()">Floor</button>
+<button onclick="mod()">Modulus</button>
+
+<h3>Result:</h3>
+<h2 id="result">---</h2>
+
+<!-- 🔽 🔽 🔽 THIS IS WHERE YOUR CODE GOES 🔽 🔽 🔽 -->
+<script>
+
+    // This replaces: a=int(input())
+    function getValues() {
+        let a = Number(document.getElementById("a").value);
+        let b = Number(document.getElementById("b").value);
+        return [a, b];
+    }
+
+    // ===== YOUR FUNCTIONS (converted from Python) =====
+
+    function add() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = a + b;
+    }
+
+    function sub() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = a - b;
+    }
+
+    function divi() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = a / b;
+    }
+
+    function mul() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = a * b;
+    }
+
+    function power() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = a ** b;
+    }
+
+    function floor() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = Math.floor(a / b);
+    }
+
+    function mod() {
+        let [a, b] = getValues();
+        document.getElementById("result").innerText = a % b;
+    }
+
+</script>
+<!-- 🔼 🔼 🔼 YOUR CODE ENDS HERE 🔼 🔼 🔼 -->
+
+</body>
+</html>
